@@ -1,4 +1,3 @@
-// 
 import {useSession} from "./SessionContext";
 
 export default function PrivacyToggle() {
